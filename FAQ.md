@@ -1,4 +1,3 @@
-## FAQ
 - What do you need of Swagger? 
 Swagger is a tool that allows you to document your API, exposing the paths, verbs, and models.
 - What report templates is supported?
